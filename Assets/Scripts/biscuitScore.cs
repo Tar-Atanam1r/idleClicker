@@ -5,6 +5,6 @@ public class biscuitScore : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void OnMouseDown()
     {
-        scoreManager.instance.addPoint();
+        scoreManager.instance.addBiscuits(1);
     }
 }

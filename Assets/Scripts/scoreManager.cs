@@ -7,8 +7,8 @@ public class scoreManager : MonoBehaviour
     public static scoreManager instance;
 
     public TextMeshProUGUI scoreText;
-    public int score = 0;
-    public float cps;
+    public float bps = 0;
+    public float biscuits;
 
     private void Awake()
     {
@@ -18,19 +18,30 @@ public class scoreManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        scoreText.text = score.ToString() + " points";
+        scoreText.text = biscuits.ToString() + " biscuits";
+        Time.fixedDeltaTime = 1f;
     }
-    public void addPoint()
+    public void addBiscuits(float tempBiscuits)
     {
-        score += 1;
-        scoreText.text = score.ToString() + " points";
+        biscuits += tempBiscuits;
+        //scoreText.text = biscuits.ToString() + " points";
+    }
+
+    public void increaseBPS(float tempBPS)
+    {
+        bps += tempBPS;
     }
 
 
 
     void FixedUpdate()
     {
-        scoreText.text = cps.ToString() + " points";
+        biscuits += bps;
+    }
+
+    void Update()
+    {
+        scoreText.text = biscuits.ToString() + " biscuits";
     }
 
 }

@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: -4388295992430770573}
   m_Layer: 0
   m_Name: clicker
-  m_TagString: Untagged
+  m_TagString: clicker
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
