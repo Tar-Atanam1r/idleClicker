@@ -8,7 +8,7 @@ public class scoreManager : MonoBehaviour
 
     public TextMeshProUGUI scoreText;
     public float bps = 0;
-    public float biscuits;
+    public float biscuits = 0;
 
     private void Awake()
     {
@@ -42,6 +42,8 @@ public class scoreManager : MonoBehaviour
     void Update()
     {
         scoreText.text = biscuits.ToString() + " biscuits";
+        Debug.Log(bps);
+        
     }
 
 }

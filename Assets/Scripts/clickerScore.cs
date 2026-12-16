@@ -4,16 +4,27 @@ using System;
 
 public class clickerScore : MonoBehaviour
 {
-    int clickerCount;
-    int ClickerCount
+    private float clickerCount;
+    public float ClickerCount
     {
-        get => clickerCount;
+        get
+        {
+            return clickerCount;
+        }
         set
         {
-            int added = value - clickerCount;
-            clickerCount = value;
-            scoreManager.instance.increaseBPS(added * 0.5f);
+            if(clickerCount != value)
+            {
+                float added = value - clickerCount;
+                clickerCount = value;
+                scoreManager.instance.increaseBPS(added * 1f);
+            }
         }
+    }
+
+    void Start()
+    {
+
     }
     // Update is called once per frame
     void Update()
