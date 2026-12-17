@@ -1,6 +1,8 @@
 using UnityEngine;
-using System.Collections;
+using System;
+using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem;
+using System.Collections;
 
 public class clickerBuy : MonoBehaviour
 {
@@ -11,8 +13,7 @@ public class clickerBuy : MonoBehaviour
     {
         if (scoreManager.instance.biscuits > 5)
         {
-            Vector3 spawnPos = new Vector3(Random.Range(-7.5f, -3f), Random.Range(1.75f, -1.75f), 0f);
-            Instantiate(clicker, spawnPos, Quaternion.identity);
+            Instantiate(clicker);
             scoreManager.instance.biscuits -= 5;
         }
 
