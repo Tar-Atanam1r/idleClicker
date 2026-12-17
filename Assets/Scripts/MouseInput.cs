@@ -14,7 +14,7 @@ public class MouseInput : MonoBehaviour
         
         if(Input.GetMouseButtonDown(0))
         {
-            Debug.Log("left button clicked");
+            //Debug.Log("left button clicked");
         }
     }
 

@@ -4,7 +4,7 @@ using UnityEngine.UI;
 
 public class scoreManager : MonoBehaviour
 {
-    public static scoreManager instance;
+    public static scoreManager scoreInstance;
 
     public TextMeshProUGUI scoreText;
     public float bps = 0;
@@ -12,7 +12,7 @@ public class scoreManager : MonoBehaviour
 
     private void Awake()
     {
-        instance = this;
+        scoreInstance = this;
     }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -42,7 +42,6 @@ public class scoreManager : MonoBehaviour
     void Update()
     {
         scoreText.text = biscuits.ToString() + " biscuits";
-        Debug.Log(bps);
         
     }
 

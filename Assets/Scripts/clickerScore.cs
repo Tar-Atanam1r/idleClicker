@@ -17,7 +17,7 @@ public class clickerScore : MonoBehaviour
             {
                 float added = value - clickerCount;
                 clickerCount = value;
-                scoreManager.instance.increaseBPS(added * 1f);
+                scoreManager.scoreInstance.increaseBPS(added * 1f);
             }
         }
     }
