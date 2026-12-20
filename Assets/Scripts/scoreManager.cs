@@ -19,7 +19,6 @@ public class scoreManager : MonoBehaviour
     void Start()
     {
         scoreText.text = biscuits.ToString() + " biscuits";
-        Time.fixedDeltaTime = 1f;
     }
     public void addBiscuits(float tempBiscuits)
     {
@@ -33,15 +32,10 @@ public class scoreManager : MonoBehaviour
     }
 
 
-
-    void FixedUpdate()
-    {
-        biscuits += bps;
-    }
-
     void Update()
     {
-        scoreText.text = biscuits.ToString() + " biscuits";
+        biscuits += bps * Time.deltaTime;
+        scoreText.text = biscuits.ToString("F0") + " biscuits";
         
     }
 

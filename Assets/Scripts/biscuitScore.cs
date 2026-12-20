@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class biscuitScore : MonoBehaviour
 {
@@ -8,5 +9,14 @@ public class biscuitScore : MonoBehaviour
     {
         scoreManager.scoreInstance.addBiscuits(1);
         src.Play();
+    }
+
+    void Update()
+    {
+        if (Input.GetKeyDown("space"))
+        {
+            scoreManager.scoreInstance.addBiscuits(1);
+            src.Play();
+        }
     }
 }

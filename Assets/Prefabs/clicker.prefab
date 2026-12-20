@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 612564186759408262}
   - component: {fileID: 3181290299121315967}
   - component: {fileID: -4733965478811978113}
+  - component: {fileID: -3954559686380503611}
   m_Layer: 0
   m_Name: clicker
   m_TagString: clicker
@@ -114,3 +115,19 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.09, y: 0.11999999, z: 0.2}
   m_Center: {x: -0.034999996, y: 0.1, z: 0}
+--- !u!111 &-3954559686380503611
+Animation:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7855404272633307810}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_Animation: {fileID: 0}
+  m_Animations: []
+  m_WrapMode: 0
+  m_PlayAutomatically: 1
+  m_AnimatePhysics: 0
+  m_UpdateMode: 0
+  m_CullingType: 0
