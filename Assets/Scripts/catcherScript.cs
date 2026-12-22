@@ -9,6 +9,7 @@ public class catcherScript : MonoBehaviour
     Collider2D collider;
     Transform eventParent;
     bool isVisible;
+    bool cookiesLeft;
 
     void Start()
     {
@@ -33,7 +34,14 @@ public class catcherScript : MonoBehaviour
     }
     void Update()
     {
-        bool cookiesLeft = eventParent.childCount > 0;
+        if (eventParent.childCount > 0)
+        {
+            cookiesLeft = true;
+        }
+        else
+        {
+            cookiesLeft = false;
+        }
         setVisible(eventManager.eventInstance.eventRunning || cookiesLeft);
     }
 

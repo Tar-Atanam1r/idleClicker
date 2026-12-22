@@ -33,6 +33,7 @@ public class pickupEvent : MonoBehaviour
         eventManager.eventInstance.eventStart = true;
         eventManager.eventInstance.targetEventTime = 10f;
         setVisible(false);
+        timer = waitTime;
         Debug.Log("event started");
     }
 
@@ -48,12 +49,12 @@ public class pickupEvent : MonoBehaviour
 
     void Update()
     {
-        if (eventManager.eventInstance.eventStart == false)
+        if (!eventManager.eventInstance.eventStart)
         {
             timer -= Time.deltaTime;
-            if (timer < 0f)
+            if (timer < 0)
             {
-                setVisible(isVisible == false);
+                setVisible(!isVisible);
                 if (isVisible)
                 {
                     timer = visibleTime;
@@ -66,8 +67,7 @@ public class pickupEvent : MonoBehaviour
         }
 
 
-        
-        
+
         if (eventManager.eventInstance.eventStart == true)
         {
             eventManager.eventInstance.fallEvent(pickup, eventparent);
