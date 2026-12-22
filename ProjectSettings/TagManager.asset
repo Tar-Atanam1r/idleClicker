@@ -8,6 +8,8 @@ TagManager:
   - clicker
   - puncher
   - catcher
+  - smasher
+  - basher
   layers:
   - Default
   - TransparentFX

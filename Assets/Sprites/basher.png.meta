@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: df0e2f9d5e553e44e8276e4f5b331e59
+guid: 65c8156fa46f24a4baa2ede46872c162
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1068769444682072707
-    second: basher_0
+      213: 7784617385231512251
+    second: smasher_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: basher_0
+      name: smasher_0
       rect:
         serializedVersion: 2
-        x: 88
-        y: 81
-        width: 806
-        height: 815
+        x: 0
+        y: 0
+        width: 900
+        height: 1206
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7dfee64ad7fa21f0800000000000000
-      internalID: -1068769444682072707
+      spriteID: bb2fd076444880c60800000000000000
+      internalID: 7784617385231512251
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      basher_0: -1068769444682072707
+      smasher_0: 7784617385231512251
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -1,4 +1,5 @@
 using System.Net;
+using TMPro;
 using UnityEngine;
 
 public class purchaseManager : MonoBehaviour
@@ -7,6 +8,7 @@ public class purchaseManager : MonoBehaviour
     public bool spawnClicker = false;
     public bool spawnPuncher = false;
     public bool spawnSmasher = false;
+    public bool spawnBasher = false;
     public bool clickerCollision = false;
 
     private void Awake()
@@ -40,7 +42,14 @@ public class purchaseManager : MonoBehaviour
     public void SpawnSmasher(GameObject objectParam, Transform objectParentParam)
     {
         Vector3 spawnPos = new Vector3(Random.Range(-7.0f, -4.0f), -3.0f, 0f);
-        Quaternion rotation = Quaternion.Euler(0f, 0f, -180f);
+        Quaternion rotation = Quaternion.Euler(0f, 0f, 40f);
+        Instantiate(objectParam, spawnPos, rotation, objectParentParam);
+    }
+
+    public void SpawnBasher(GameObject objectParam, Transform objectParentParam)
+    {
+        Vector3 spawnPos = new Vector3(-2.0f, Random.Range(1.5f, -1.5f), 0f);
+        Quaternion rotation = Quaternion.Euler(0f, 0f, 90f);
         Instantiate(objectParam, spawnPos, rotation, objectParentParam);
     }
 }
