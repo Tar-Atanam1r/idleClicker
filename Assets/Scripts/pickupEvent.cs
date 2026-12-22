@@ -10,8 +10,8 @@ public class pickupEvent : MonoBehaviour
     SpriteRenderer sprite;
     Collider2D collider;
 
-    float waitTime = 15f;
-    float visibleTime = 5f;
+    float waitTime = 30f;
+    float visibleTime = 3f;
     bool isVisible;
     float timer;
 
